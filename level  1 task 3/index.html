@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Temperature Converter</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bg-grid"></div>
+  <div class="glow glow-1"></div>
+  <div class="glow glow-2"></div>
+
+  <main class="container">
+    <header>
+      <div class="title-wrap">
+        <span class="label-tag">UNIT CONVERTER</span>
+        <h1>TEMP<span class="accent">°</span></h1>
+        <p class="subtitle">Fahrenheit · Celsius · Kelvin</p>
+      </div>
+    </header>
+
+    <section class="card">
+      <!-- INPUT -->
+      <div class="field-group">
+        <label for="tempInput">Temperature Value</label>
+        <div class="input-wrap">
+          <input
+            type="number"
+            id="tempInput"
+            placeholder="0"
+            step="any"
+            autocomplete="off"
+          />
+          <span class="unit-badge" id="unitBadge">°C</span>
+        </div>
+        <span class="error-msg" id="errorMsg">Please enter a valid number.</span>
+      </div>
+
+      <!-- UNIT SELECTOR -->
+      <div class="field-group">
+        <label>Input Unit</label>
+        <div class="radio-group">
+          <label class="radio-btn">
+            <input type="radio" name="unit" value="C" checked />
+            <span class="radio-box">
+              <span class="radio-icon">°C</span>
+              <span class="radio-label">Celsius</span>
+            </span>
+          </label>
+          <label class="radio-btn">
+            <input type="radio" name="unit" value="F" />
+            <span class="radio-box">
+              <span class="radio-icon">°F</span>
+              <span class="radio-label">Fahrenheit</span>
+            </span>
+          </label>
+          <label class="radio-btn">
+            <input type="radio" name="unit" value="K" />
+            <span class="radio-box">
+              <span class="radio-icon">K</span>
+              <span class="radio-label">Kelvin</span>
+            </span>
+          </label>
+        </div>
+      </div>
+
+      <!-- CONVERT BUTTON -->
+      <button class="convert-btn" id="convertBtn">
+        <span class="btn-text">Convert</span>
+        <span class="btn-arrow">→</span>
+      </button>
+
+      <!-- RESULTS -->
+      <div class="results" id="results">
+        <div class="result-card" id="res-C">
+          <div class="res-unit">°C</div>
+          <div class="res-name">Celsius</div>
+          <div class="res-value" id="val-C">—</div>
+        </div>
+        <div class="result-card" id="res-F">
+          <div class="res-unit">°F</div>
+          <div class="res-name">Fahrenheit</div>
+          <div class="res-value" id="val-F">—</div>
+        </div>
+        <div class="result-card" id="res-K">
+          <div class="res-unit">K</div>
+          <div class="res-name">Kelvin</div>
+          <div class="res-value" id="val-K">—</div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <p>Built with precision · No dependencies</p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
